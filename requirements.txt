@@ -1,0 +1,8 @@
+paho-mqtt
+python-dotenv
+fastapi
+uvicorn
+pymongo
+influxdb-client
+firebase-admin
+functions-framework
